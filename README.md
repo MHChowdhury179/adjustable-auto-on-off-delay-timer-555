@@ -61,18 +61,18 @@ R = T / (1.1 × C)
 
 ### **Figure 1: Schematic Diagram of Adjustable Auto On/Off Delay Timer Circuit**
 
-![Figure 1: Schematic Diagram of Adjustable Auto On/Off Delay Timer Circuit](assets/circuit-diagram/schematic_diagram_555_timer.png)
+![Figure 1: Schematic Diagram of Adjustable Auto On/Off Delay Timer Circuit](schematic_diagram_555_timer.png)
 
-**Description:**
+
 This figure shows the schematic diagram of the adjustable auto on/off delay timer circuit using a 555 timer IC, resistor, potentiometer, capacitor, push button switch, LED, and 9V DC supply.
 
 ## **Hardware Implementation**
 
 ### **Figure 2: Circuit View with Components on CCB**
 
-![Figure 2: Circuit View with Components on CCB](assets/hardware/circuit_view_components_ccb.png)
+![Figure 2: Circuit View with Components on CCB](circuit_view_components_ccb.png)
 
-**Description:**
+
 This figure shows the completed circuit after placing and soldering the components on the CCB board. The circuit includes the 555 timer IC, LED indicator, capacitor, resistors, push button switch, potentiometer, and 9V battery.
 
 ## **Working Procedure**
@@ -132,18 +132,3 @@ By changing the resistance of the potentiometer, different time delays were obta
 * Sequential output device control
 * Simple electronics timing project
 
-## **Documentation**
-
-The full project report is available in:
-
-```text
-docs/adjustable-auto-on-off-delay-timer-report.pdf
-```
-
-## **License**
-
-This project is licensed under the MIT License. See the `LICENSE` file for details.
-
-## **Author**
-
-Prepared as an academic electronics project based on an adjustable auto on/off delay timer circuit using the 555 timer IC.
